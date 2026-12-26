@@ -517,61 +517,14 @@ export default function App() {
             </div>
           </section>
 
-          {/* 05. WEDDING SCHEDULE */}
+          {/* 05. SAVE OUR DATE ILLUSTRATION */}
           <section className="section-wrap reveal-section" id="schedule">
-            <div className="section-heading">
-              <span className="eyebrow">When &amp; Where</span>
-              <h2>Wedding Ceremony &amp; Reception</h2>
-            </div>
-
-            <div className="date-banner">
-              <div className="date-col">
-                <span className="date-meta">Day</span>
-                <strong className="date-val">Friday</strong>
-              </div>
-              <div className="date-divider" aria-hidden="true" />
-              <div className="date-col date-center">
-                <span className="date-month">January</span>
-                <strong className="date-day">01</strong>
-                <span className="date-year">2027</span>
-              </div>
-              <div className="date-divider" aria-hidden="true" />
-              <div className="date-col">
-                <span className="date-meta">Time</span>
-                <strong className="date-val">At 04:30 PM</strong>
-              </div>
-            </div>
-
-            <div className="hijri-pill">
-              Hijri Date: <strong>23 Rajab 1448</strong>
-            </div>
-
-            <div className="events-grid">
-              <div className="event-card">
-                <div className="event-illus" aria-hidden="true">
-                  <NikahIllustration />
-                </div>
-                <h3>Nikah</h3>
-                <p className="event-time">04:30 PM &middot; After Asar Namaz</p>
-                <p className="event-place">
-                  <strong>At Groom&apos;s Residence</strong>
-                  <br />
-                  CH House (Kovval), Chemnad
-                </p>
-              </div>
-
-              <div className="event-card">
-                <div className="event-illus" aria-hidden="true">
-                  <ReceptionIllustration />
-                </div>
-                <h3>Reception</h3>
-                <p className="event-time">6:00 PM to 9:00 PM</p>
-                <p className="event-place">
-                  <strong>At Groom&apos;s Residence</strong>
-                  <br />
-                  CH House (Kovval), Chemnad
-                </p>
-              </div>
+            <div className="save-date-image-wrap">
+              <img
+                src="/assets/save-our-date-jan.jpg"
+                alt="Save our Date — January 01, 2027 — Shabeen and Sukaina"
+                className="save-date-image"
+              />
             </div>
           </section>
 
