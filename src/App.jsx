@@ -341,7 +341,7 @@ export default function App() {
               </h1>
 
               <p className="hero-subline">
-                These kids are getting married &mdash; from little childhood snapshots to forever together
+                These kids are getting married &mdash; Two hearts, Two families - Forever Together
               </p>
 
               {/* Calendar-inspired Date Display */}

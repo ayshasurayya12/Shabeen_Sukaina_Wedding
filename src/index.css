@@ -1059,10 +1059,11 @@ body {
 .venue-time-script {
   display: block;
   font-family: 'Great Vibes', cursive;
-  font-size: clamp(1.65rem, 3.2vw, 2.1rem);
+  font-size: clamp(1.2rem, 3.6vw, 1.95rem);
   color: var(--maroon);
   line-height: 1.15;
   margin-bottom: 0.15rem;
+  white-space: nowrap;
 }
 
 .venue-event-name {
@@ -1337,24 +1338,45 @@ body {
   }
 
   .couple-grid,
-  .events-grid,
-  .venue-row {
+  .events-grid {
     grid-template-columns: 1fr;
     gap: 1rem;
   }
 
-  .venue-s-svg {
-    display: none;
+  .venue-s-curve-stage {
+    gap: 1.75rem;
   }
 
-  .venue-detail-box.align-left,
+  .venue-row {
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+  }
+
+  .venue-illus-box svg {
+    max-width: 125px;
+  }
+
+  .venue-detail-box.align-left {
+    padding-left: 0.25rem;
+  }
+
   .venue-detail-box.align-right {
-    text-align: center;
-    padding: 0;
+    padding-right: 0.25rem;
   }
 
-  .venue-row-bottom .venue-illus-box {
-    order: -1;
+  .venue-event-name {
+    font-size: 1.3rem;
+  }
+
+  .venue-event-addr {
+    font-size: 0.8rem;
+  }
+
+  .music-fab {
+    right: 0.75rem;
+    bottom: 0.75rem;
+    padding: 0.45rem 0.75rem;
+    font-size: 0.75rem;
   }
 
   .date-banner {
